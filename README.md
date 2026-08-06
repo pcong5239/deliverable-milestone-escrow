@@ -4,7 +4,7 @@ A standalone GenLayer Intelligent Contract that holds funded milestone tranches,
 
 ## Status
 
-Contract implementation, automated Direct Mode tests, and a verified Studionet deployment are present. Public repository release remains pending.
+Contract implementation, automated Direct Mode tests, a verified Studionet deployment, and a public repository release are present.
 
 ## Live Deployment
 
