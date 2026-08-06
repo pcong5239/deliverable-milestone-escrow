@@ -1,0 +1,45 @@
+{
+  "network": {
+    "name": "GenLayer Studionet",
+    "chain_id": 61999,
+    "contract": "0x89Fcf8FF56E8261601e2025832f3b19c6D394835"
+  },
+  "create_escrow": {
+    "sender": "0x28e9CeBB66d2fBBfF71bE3CFEE7a7332A97ACb6B",
+    "value_gen": "1",
+    "contributor": "0x92ec8364dA5B80b3DAAb921f3fBBB5F807DaF2Fe",
+    "title": "Studionet external-message documentation milestone",
+    "criteria_json": "[{\"label\":\"Finalized external-message rule\",\"requirement\":\"The evidence page explicitly states that external messages can only be emitted on='finalized'.\",\"weight_bps\":6000},{\"label\":\"Accepted external-message claim\",\"requirement\":\"The evidence page explicitly states that external messages can be emitted on='accepted'.\",\"weight_bps\":4000}]",
+    "deadline": 1788625679,
+    "transaction": "0x80c3b9da03ed91bc5d90d1f8892045a2148c6ab430e0efd4a03173b4c6c8ce71"
+  },
+  "revision_1_counterexample": {
+    "sender": "0x92ec8364dA5B80b3DAAb921f3fBBB5F807DaF2Fe",
+    "escrow_id": 1,
+    "evidence_urls_json": "[\"https://docs.genlayer.com/developers/intelligent-contracts/features/messages\"]",
+    "submit_transaction": "0x7fb14d2036d9d019cb208d564f0ca4c5e5264599c3d450a6a65a2722a06d676e",
+    "evaluate_transaction": "0x2d6c12806d4517c464dbbccc822cea4e704b9881651ab9a2f4e9a9a86fed092b",
+    "verdict_vector": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ]
+  },
+  "revision_2_partial_release": {
+    "sender": "0x92ec8364dA5B80b3DAAb921f3fBBB5F807DaF2Fe",
+    "escrow_id": 1,
+    "evidence_urls_json": "[\"https://docs.genlayer.com/developers/intelligent-contracts/features/messages.md\"]",
+    "submit_transaction": "0x6c3698d5eb47d9aa04cf563b82e538c52b5cdd42f175798c7104931d50f1469b",
+    "evaluate_transaction": "0xdf7c8c6f7c32823510c39054d3f881525f1077742c2b5090dc1f619004dff785",
+    "verdict_vector": [
+      "MET",
+      "NOT_MET"
+    ]
+  },
+  "withdraw_contributor": {
+    "sender": "0x92ec8364dA5B80b3DAAb921f3fBBB5F807DaF2Fe",
+    "escrow_id": 1,
+    "transaction": "0xa6b0eaa9a1e9e509bb7bff4bfec151f91d3b5f96b6c0712e9e6e56858b1ce337",
+    "triggered_transfer": "0x059efac409459f55298d9fb889529818dd616798288551f4ad892a9742bb715d",
+    "value_wei": "600000000000000000"
+  }
+}
